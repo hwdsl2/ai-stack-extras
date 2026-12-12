@@ -1,10 +1,10 @@
 {
   "by_accel": {
     "cpu": 351,
-    "cuda": 235
+    "cuda": 236
   },
   "by_arch": {
-    "amd64": 388,
+    "amd64": 389,
     "arm64": 111,
     "other": 87
   },
@@ -16,7 +16,7 @@
     "chat-only": 36,
     "chat-ui": 44,
     "code-assistant": 47,
-    "full": 305,
+    "full": 306,
     "rag-pipeline": 25,
     "rag-pipeline-full": 29,
     "voice-chat": 39,
@@ -122,7 +122,7 @@
     "usage-v1-upgrade-full-cpu-amd64": 21,
     "usage-v1-upgrade-full-cpu-arm64": 2,
     "usage-v1-upgrade-full-cpu-other": 2,
-    "usage-v1-upgrade-full-cuda-amd64": 38,
+    "usage-v1-upgrade-full-cuda-amd64": 39,
     "usage-v1-upgrade-full-cuda-arm64": 2,
     "usage-v1-upgrade-full-cuda-other": 2,
     "usage-v1-upgrade-rag-pipeline-cpu-amd64": 2,
@@ -150,16 +150,16 @@
     "usage-v1-upgrade-voice-pipeline-cuda-arm64": 2,
     "usage-v1-upgrade-voice-pipeline-cuda-other": 2
   },
-  "generated_at": "2026-12-11T18:12:34Z",
+  "generated_at": "2026-12-12T16:55:09Z",
   "owner": "hwdsl2",
   "release_id": 345606754,
   "repo": "ai-stack-extras",
   "tag": "v1.0.0",
   "totals": {
-    "all": 586,
+    "all": 587,
     "deploy": 368,
     "features": 38,
-    "main": 548,
-    "upgrade": 180
+    "main": 549,
+    "upgrade": 181
   }
 }
