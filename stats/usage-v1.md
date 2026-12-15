@@ -1,6 +1,6 @@
 # Self-Hosted AI Stack Usage Counts
 
-Last updated: `2026-12-14T17:27:37Z`
+Last updated: `2026-12-15T21:42:22Z`
 
 Counts are approximate GitHub release asset download counts, not unique users or active installs.
 
@@ -8,9 +8,9 @@ Counts are approximate GitHub release asset download counts, not unique users or
 
 | Metric | Count |
 |---|---:|
-| all | 590 |
+| all | 591 |
 | main | 552 |
-| features | 38 |
+| features | 39 |
 | deploy | 371 |
 | upgrade | 181 |
 
@@ -22,7 +22,7 @@ Counts are approximate GitHub release asset download counts, not unique users or
 | chat-only | 36 |
 | chat-ui | 44 |
 | code-assistant | 47 |
-| full | 309 |
+| full | 310 |
 | rag-pipeline | 25 |
 | rag-pipeline-full | 29 |
 | voice-chat | 39 |
@@ -33,13 +33,13 @@ Counts are approximate GitHub release asset download counts, not unique users or
 | Name | Count |
 |---|---:|
 | cpu | 353 |
-| cuda | 237 |
+| cuda | 238 |
 
 ## By Architecture
 
 | Name | Count |
 |---|---:|
-| amd64 | 392 |
+| amd64 | 393 |
 | arm64 | 111 |
 | other | 87 |
 
@@ -47,7 +47,7 @@ Counts are approximate GitHub release asset download counts, not unique users or
 
 | Name | Count |
 |---|---:|
-| proxy-caddy | 38 |
+| proxy-caddy | 39 |
 
 ## Raw Counters
 
@@ -164,7 +164,7 @@ Counts are approximate GitHub release asset download counts, not unique users or
 | `usage-v1-feature-proxy-caddy-full-cpu-amd64` | 2 |
 | `usage-v1-feature-proxy-caddy-full-cpu-arm64` | 2 |
 | `usage-v1-feature-proxy-caddy-full-cpu-other` | 2 |
-| `usage-v1-feature-proxy-caddy-full-cuda-amd64` | 4 |
+| `usage-v1-feature-proxy-caddy-full-cuda-amd64` | 5 |
 | `usage-v1-feature-proxy-caddy-full-cuda-arm64` | 2 |
 | `usage-v1-feature-proxy-caddy-full-cuda-other` | 2 |
 | `usage-v1-feature-proxy-caddy-chat-ui-cpu-amd64` | 2 |
