@@ -1,6 +1,6 @@
 # Component Usage Counts
 
-Last updated: `2026-12-19T07:56:37Z`
+Last updated: `2026-12-20T08:12:27Z`
 
 Counts are approximate GitHub release asset download counts, not unique users or active installs.
 The `cpu`/`cuda` dimension is the Docker image variant, not measured runtime hardware use.
@@ -10,62 +10,62 @@ The CUDA-capable image variant table excludes CPU-only components: embeddings, l
 
 | Metric | Count |
 |---|---:|
-| all | 23285 |
-| deploy | 16611 |
-| upgrade | 6674 |
+| all | 23335 |
+| deploy | 16657 |
+| upgrade | 6678 |
 
 ## By Component
 
 | Name | Count |
 |---|---:|
-| docling | 1810 |
+| docling | 1812 |
 | embeddings | 661 |
-| kokoro | 3007 |
+| kokoro | 3022 |
 | litellm | 592 |
-| mcp | 802 |
+| mcp | 804 |
 | ollama | 645 |
-| whisper | 14771 |
+| whisper | 14802 |
 | whisperlive | 997 |
 
 ## By Image Variant
 
 | Name | Count |
 |---|---:|
-| cpu | 18733 |
-| cuda | 4552 |
+| cpu | 18773 |
+| cuda | 4562 |
 
 ## By Image Variant (CUDA-Capable Components Only)
 
 | Name | Count |
 |---|---:|
-| cpu | 16678 |
-| cuda | 4552 |
+| cpu | 16716 |
+| cuda | 4562 |
 
 ## By Architecture
 
 | Name | Count |
 |---|---:|
-| amd64 | 20960 |
-| arm64 | 2273 |
+| amd64 | 21009 |
+| arm64 | 2274 |
 | other | 52 |
 
 ## Raw Counters
 
 | Asset | Count |
 |---|---:|
-| `cu-v1-whisper-deploy-cpu-amd64` | 7488 |
-| `cu-v1-whisper-deploy-cpu-arm64` | 1289 |
+| `cu-v1-whisper-deploy-cpu-amd64` | 7508 |
+| `cu-v1-whisper-deploy-cpu-arm64` | 1290 |
 | `cu-v1-whisper-deploy-cpu-other` | 2 |
-| `cu-v1-whisper-deploy-cuda-amd64` | 1637 |
+| `cu-v1-whisper-deploy-cuda-amd64` | 1645 |
 | `cu-v1-whisper-deploy-cuda-arm64` | 2 |
 | `cu-v1-whisper-deploy-cuda-other` | 2 |
-| `cu-v1-whisper-upgrade-cpu-amd64` | 2673 |
+| `cu-v1-whisper-upgrade-cpu-amd64` | 2675 |
 | `cu-v1-whisper-upgrade-cpu-arm64` | 358 |
 | `cu-v1-whisper-upgrade-cpu-other` | 2 |
 | `cu-v1-whisper-upgrade-cuda-amd64` | 1314 |
 | `cu-v1-whisper-upgrade-cuda-arm64` | 2 |
 | `cu-v1-whisper-upgrade-cuda-other` | 2 |
-| `cu-v1-kokoro-deploy-cpu-amd64` | 1740 |
+| `cu-v1-kokoro-deploy-cpu-amd64` | 1753 |
 | `cu-v1-kokoro-deploy-cpu-arm64` | 49 |
 | `cu-v1-kokoro-deploy-cpu-other` | 2 |
 | `cu-v1-kokoro-deploy-cuda-amd64` | 449 |
@@ -74,10 +74,10 @@ The CUDA-capable image variant table excludes CPU-only components: embeddings, l
 | `cu-v1-kokoro-upgrade-cpu-amd64` | 516 |
 | `cu-v1-kokoro-upgrade-cpu-arm64` | 24 |
 | `cu-v1-kokoro-upgrade-cpu-other` | 2 |
-| `cu-v1-kokoro-upgrade-cuda-amd64` | 217 |
+| `cu-v1-kokoro-upgrade-cuda-amd64` | 219 |
 | `cu-v1-kokoro-upgrade-cuda-arm64` | 2 |
 | `cu-v1-kokoro-upgrade-cuda-other` | 2 |
-| `cu-v1-docling-deploy-cpu-amd64` | 1034 |
+| `cu-v1-docling-deploy-cpu-amd64` | 1036 |
 | `cu-v1-docling-deploy-cpu-arm64` | 184 |
 | `cu-v1-docling-deploy-cpu-other` | 2 |
 | `cu-v1-docling-deploy-cuda-amd64` | 206 |
@@ -89,7 +89,7 @@ The CUDA-capable image variant table excludes CPU-only components: embeddings, l
 | `cu-v1-docling-upgrade-cuda-amd64` | 102 |
 | `cu-v1-docling-upgrade-cuda-arm64` | 2 |
 | `cu-v1-docling-upgrade-cuda-other` | 2 |
-| `cu-v1-mcp-deploy-cpu-amd64` | 525 |
+| `cu-v1-mcp-deploy-cpu-amd64` | 527 |
 | `cu-v1-mcp-deploy-cpu-arm64` | 46 |
 | `cu-v1-mcp-deploy-cpu-other` | 2 |
 | `cu-v1-mcp-upgrade-cpu-amd64` | 209 |
