@@ -1,11 +1,11 @@
 {
   "by_accel": {
-    "cpu": 355,
+    "cpu": 357,
     "cuda": 238
   },
   "by_arch": {
-    "amd64": 395,
-    "arm64": 111,
+    "amd64": 396,
+    "arm64": 112,
     "other": 87
   },
   "by_feature": {
@@ -15,8 +15,8 @@
     "ai-tools": 35,
     "chat-only": 36,
     "chat-ui": 44,
-    "code-assistant": 47,
-    "full": 312,
+    "code-assistant": 48,
+    "full": 313,
     "rag-pipeline": 25,
     "rag-pipeline-full": 29,
     "voice-chat": 39,
@@ -42,12 +42,12 @@
     "usage-v1-deploy-chat-ui-cuda-arm64": 2,
     "usage-v1-deploy-chat-ui-cuda-other": 2,
     "usage-v1-deploy-code-assistant-cpu-amd64": 13,
-    "usage-v1-deploy-code-assistant-cpu-arm64": 3,
+    "usage-v1-deploy-code-assistant-cpu-arm64": 4,
     "usage-v1-deploy-code-assistant-cpu-other": 2,
     "usage-v1-deploy-code-assistant-cuda-amd64": 4,
     "usage-v1-deploy-code-assistant-cuda-arm64": 2,
     "usage-v1-deploy-code-assistant-cuda-other": 2,
-    "usage-v1-deploy-full-cpu-amd64": 153,
+    "usage-v1-deploy-full-cpu-amd64": 154,
     "usage-v1-deploy-full-cpu-arm64": 16,
     "usage-v1-deploy-full-cpu-other": 2,
     "usage-v1-deploy-full-cuda-amd64": 47,
@@ -150,16 +150,16 @@
     "usage-v1-upgrade-voice-pipeline-cuda-arm64": 2,
     "usage-v1-upgrade-voice-pipeline-cuda-other": 2
   },
-  "generated_at": "2026-12-19T07:56:36Z",
+  "generated_at": "2026-12-31T09:28:05Z",
   "owner": "hwdsl2",
   "release_id": 345606754,
   "repo": "ai-stack-extras",
   "tag": "v1.0.0",
   "totals": {
-    "all": 593,
-    "deploy": 373,
+    "all": 595,
+    "deploy": 375,
     "features": 39,
-    "main": 554,
+    "main": 556,
     "upgrade": 181
   }
 }
