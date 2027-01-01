@@ -1,6 +1,6 @@
 # Self-Hosted AI Stack Usage Counts
 
-Last updated: `2026-12-31T09:28:05Z`
+Last updated: `2027-01-01T09:48:28Z`
 
 Counts are approximate GitHub release asset download counts, not unique users or active installs.
 
@@ -8,11 +8,11 @@ Counts are approximate GitHub release asset download counts, not unique users or
 
 | Metric | Count |
 |---|---:|
-| all | 595 |
-| main | 556 |
+| all | 598 |
+| main | 559 |
 | features | 39 |
-| deploy | 375 |
-| upgrade | 181 |
+| deploy | 377 |
+| upgrade | 182 |
 
 ## By Variant
 
@@ -22,7 +22,7 @@ Counts are approximate GitHub release asset download counts, not unique users or
 | chat-only | 36 |
 | chat-ui | 44 |
 | code-assistant | 48 |
-| full | 313 |
+| full | 316 |
 | rag-pipeline | 25 |
 | rag-pipeline-full | 29 |
 | voice-chat | 39 |
@@ -33,13 +33,13 @@ Counts are approximate GitHub release asset download counts, not unique users or
 | Name | Count |
 |---|---:|
 | cpu | 357 |
-| cuda | 238 |
+| cuda | 241 |
 
 ## By Architecture
 
 | Name | Count |
 |---|---:|
-| amd64 | 396 |
+| amd64 | 399 |
 | arm64 | 112 |
 | other | 87 |
 
@@ -56,7 +56,7 @@ Counts are approximate GitHub release asset download counts, not unique users or
 | `usage-v1-deploy-full-cpu-amd64` | 154 |
 | `usage-v1-deploy-full-cpu-arm64` | 16 |
 | `usage-v1-deploy-full-cpu-other` | 2 |
-| `usage-v1-deploy-full-cuda-amd64` | 47 |
+| `usage-v1-deploy-full-cuda-amd64` | 49 |
 | `usage-v1-deploy-full-cuda-arm64` | 9 |
 | `usage-v1-deploy-full-cuda-other` | 2 |
 | `usage-v1-deploy-chat-ui-cpu-amd64` | 7 |
@@ -110,7 +110,7 @@ Counts are approximate GitHub release asset download counts, not unique users or
 | `usage-v1-upgrade-full-cpu-amd64` | 21 |
 | `usage-v1-upgrade-full-cpu-arm64` | 2 |
 | `usage-v1-upgrade-full-cpu-other` | 2 |
-| `usage-v1-upgrade-full-cuda-amd64` | 39 |
+| `usage-v1-upgrade-full-cuda-amd64` | 40 |
 | `usage-v1-upgrade-full-cuda-arm64` | 2 |
 | `usage-v1-upgrade-full-cuda-other` | 2 |
 | `usage-v1-upgrade-chat-ui-cpu-amd64` | 3 |
