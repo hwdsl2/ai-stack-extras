@@ -1,6 +1,6 @@
 # Component Usage Counts
 
-Last updated: `2027-01-01T09:48:30Z`
+Last updated: `2027-01-02T09:11:15Z`
 
 Counts are approximate GitHub release asset download counts, not unique users or active installs.
 The `cpu`/`cuda` dimension is the Docker image variant, not measured runtime hardware use.
@@ -10,74 +10,74 @@ The CUDA-capable image variant table excludes CPU-only components: embeddings, l
 
 | Metric | Count |
 |---|---:|
-| all | 24319 |
-| deploy | 17210 |
-| upgrade | 7109 |
+| all | 24377 |
+| deploy | 17250 |
+| upgrade | 7127 |
 
 ## By Component
 
 | Name | Count |
 |---|---:|
-| docling | 1851 |
+| docling | 1852 |
 | embeddings | 675 |
-| kokoro | 3169 |
+| kokoro | 3182 |
 | litellm | 608 |
 | mcp | 833 |
-| ollama | 669 |
-| whisper | 15480 |
-| whisperlive | 1034 |
+| ollama | 670 |
+| whisper | 15521 |
+| whisperlive | 1036 |
 
 ## By Image Variant
 
 | Name | Count |
 |---|---:|
-| cpu | 19539 |
-| cuda | 4780 |
+| cpu | 19580 |
+| cuda | 4797 |
 
 ## By Image Variant (CUDA-Capable Components Only)
 
 | Name | Count |
 |---|---:|
-| cpu | 17423 |
-| cuda | 4780 |
+| cpu | 17464 |
+| cuda | 4797 |
 
 ## By Architecture
 
 | Name | Count |
 |---|---:|
-| amd64 | 21915 |
-| arm64 | 2352 |
+| amd64 | 21959 |
+| arm64 | 2366 |
 | other | 52 |
 
 ## Raw Counters
 
 | Asset | Count |
 |---|---:|
-| `cu-v1-whisper-deploy-cpu-amd64` | 7783 |
-| `cu-v1-whisper-deploy-cpu-arm64` | 1324 |
+| `cu-v1-whisper-deploy-cpu-amd64` | 7794 |
+| `cu-v1-whisper-deploy-cpu-arm64` | 1334 |
 | `cu-v1-whisper-deploy-cpu-other` | 2 |
-| `cu-v1-whisper-deploy-cuda-amd64` | 1723 |
+| `cu-v1-whisper-deploy-cuda-amd64` | 1732 |
 | `cu-v1-whisper-deploy-cuda-arm64` | 2 |
 | `cu-v1-whisper-deploy-cuda-other` | 2 |
-| `cu-v1-whisper-upgrade-cpu-amd64` | 2858 |
+| `cu-v1-whisper-upgrade-cpu-amd64` | 2864 |
 | `cu-v1-whisper-upgrade-cpu-arm64` | 377 |
 | `cu-v1-whisper-upgrade-cpu-other` | 2 |
-| `cu-v1-whisper-upgrade-cuda-amd64` | 1403 |
+| `cu-v1-whisper-upgrade-cuda-amd64` | 1408 |
 | `cu-v1-whisper-upgrade-cuda-arm64` | 2 |
 | `cu-v1-whisper-upgrade-cuda-other` | 2 |
-| `cu-v1-kokoro-deploy-cpu-amd64` | 1838 |
-| `cu-v1-kokoro-deploy-cpu-arm64` | 51 |
+| `cu-v1-kokoro-deploy-cpu-amd64` | 1845 |
+| `cu-v1-kokoro-deploy-cpu-arm64` | 53 |
 | `cu-v1-kokoro-deploy-cpu-other` | 2 |
 | `cu-v1-kokoro-deploy-cuda-amd64` | 451 |
 | `cu-v1-kokoro-deploy-cuda-arm64` | 2 |
 | `cu-v1-kokoro-deploy-cuda-other` | 2 |
-| `cu-v1-kokoro-upgrade-cpu-amd64` | 552 |
-| `cu-v1-kokoro-upgrade-cpu-arm64` | 26 |
+| `cu-v1-kokoro-upgrade-cpu-amd64` | 554 |
+| `cu-v1-kokoro-upgrade-cpu-arm64` | 27 |
 | `cu-v1-kokoro-upgrade-cpu-other` | 2 |
-| `cu-v1-kokoro-upgrade-cuda-amd64` | 239 |
+| `cu-v1-kokoro-upgrade-cuda-amd64` | 240 |
 | `cu-v1-kokoro-upgrade-cuda-arm64` | 2 |
 | `cu-v1-kokoro-upgrade-cuda-other` | 2 |
-| `cu-v1-docling-deploy-cpu-amd64` | 1048 |
+| `cu-v1-docling-deploy-cpu-amd64` | 1049 |
 | `cu-v1-docling-deploy-cpu-arm64` | 193 |
 | `cu-v1-docling-deploy-cpu-other` | 2 |
 | `cu-v1-docling-deploy-cuda-amd64` | 209 |
@@ -116,7 +116,7 @@ The CUDA-capable image variant table excludes CPU-only components: embeddings, l
 | `cu-v1-ollama-upgrade-cpu-amd64` | 113 |
 | `cu-v1-ollama-upgrade-cpu-arm64` | 7 |
 | `cu-v1-ollama-upgrade-cpu-other` | 2 |
-| `cu-v1-ollama-upgrade-cuda-amd64` | 124 |
+| `cu-v1-ollama-upgrade-cuda-amd64` | 125 |
 | `cu-v1-ollama-upgrade-cuda-arm64` | 2 |
 | `cu-v1-ollama-upgrade-cuda-other` | 2 |
 | `cu-v1-whisperlive-deploy-cpu-amd64` | 484 |
@@ -126,8 +126,8 @@ The CUDA-capable image variant table excludes CPU-only components: embeddings, l
 | `cu-v1-whisperlive-deploy-cuda-arm64` | 2 |
 | `cu-v1-whisperlive-deploy-cuda-other` | 2 |
 | `cu-v1-whisperlive-upgrade-cpu-amd64` | 130 |
-| `cu-v1-whisperlive-upgrade-cpu-arm64` | 15 |
+| `cu-v1-whisperlive-upgrade-cpu-arm64` | 16 |
 | `cu-v1-whisperlive-upgrade-cpu-other` | 2 |
-| `cu-v1-whisperlive-upgrade-cuda-amd64` | 166 |
+| `cu-v1-whisperlive-upgrade-cuda-amd64` | 167 |
 | `cu-v1-whisperlive-upgrade-cuda-arm64` | 2 |
 | `cu-v1-whisperlive-upgrade-cuda-other` | 2 |
